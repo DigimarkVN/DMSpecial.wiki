@@ -23,6 +23,7 @@ Bạn có thể dùng nhiều hashtag trong một bài viết nếu thấy liên
 # Hashtag	Chủ đề, nội dung của bài viết
 - dmvnspecial_question : Hỏi đáp thắc mắc
 - dmvnspecial_discussion: Thảo luận
+- dmvnspecial_acc : Chia sẻ tài khoản, acc vip , acc có phí các hệ thống...v.v..
 - dmvnspecial_ebook : Chia sẻ tài liệu
 - dmvnspecial_course : Chia sẻ khóa học
 - dmvnspecial_tut : Hướng dẫn sử dụng tool, dịch vụ...v.v..
