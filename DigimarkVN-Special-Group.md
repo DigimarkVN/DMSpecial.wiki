@@ -27,6 +27,8 @@ Bạn có thể dùng nhiều hashtag trong một bài viết nếu thấy liên
 - dmvnspecial_course : Chia sẻ khóa học
 - dmvnspecial_tut : Hướng dẫn sử dụng tool, dịch vụ...v.v..
 - dmvnspecial_report : Báo cáo, bóc phốt...v.v...
+- dmvnspecial_offline : Các buổi chia sẻ ngoại tuyến
+- dmvnspecial_relax : Tụ tập, nhậu nhẹp , giao lưu
 
 (Danh sách hashtag sẽ được cập nhật thêm cho phù hợp với nhóm…)
 
