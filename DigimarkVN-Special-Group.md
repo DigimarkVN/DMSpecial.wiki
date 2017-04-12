@@ -31,6 +31,8 @@ Bạn có thể dùng nhiều hashtag trong một bài viết nếu thấy liên
 - dmvnspecial_offline : Các buổi chia sẻ ngoại tuyến
 - dmvnspecial_relax : Tụ tập, nhậu nhẹp , giao lưu
 - dmvnspecial_customer : Chia sẻ kèo, khách hàng...
+- dmvnspecial_data : Chia sẻ data, dữ liệu ..v.v..
+- dmvnspecial_project : Chia sẻ dự án DM
 
 (Danh sách hashtag sẽ được cập nhật thêm cho phù hợp với nhóm…)
 
