@@ -21,18 +21,19 @@ Nhằm mục đích phân loại nội dung cũng như giúp các bạn dễ dà
 Bạn có thể dùng nhiều hashtag trong một bài viết nếu thấy liên quan tới chủ đề bạn muốn chia sẻ.
 
 # Hashtag	Chủ đề, nội dung của bài viết
-- dmvnspecial_question : Hỏi đáp thắc mắc
-- dmvnspecial_discussion: Thảo luận
-- dmvnspecial_acc : Chia sẻ tài khoản, acc vip , acc có phí các hệ thống...v.v..
-- dmvnspecial_ebook : Chia sẻ tài liệu
-- dmvnspecial_course : Chia sẻ khóa học
-- dmvnspecial_tut : Hướng dẫn sử dụng tool, dịch vụ...v.v..
-- dmvnspecial_report : Báo cáo, bóc phốt...v.v...
-- dmvnspecial_offline : Các buổi chia sẻ ngoại tuyến
-- dmvnspecial_relax : Tụ tập, nhậu nhẹp , giao lưu
-- dmvnspecial_customer : Chia sẻ kèo, khách hàng...
-- dmvnspecial_data : Chia sẻ data, dữ liệu ..v.v..
-- dmvnspecial_project : Chia sẻ dự án DM
+- #dmvnspecial_question : Hỏi đáp thắc mắc
+- #dmvnspecial_discussion: Thảo luận
+- #dmvnspecial_acc : Chia sẻ tài khoản, acc vip , acc có phí các hệ thống...v.v..
+- #dmvnspecial_ebook : Chia sẻ tài liệu
+- #dmvnspecial_course : Chia sẻ khóa học
+- #dmvnspecial_tut : Hướng dẫn sử dụng tool, dịch vụ...v.v..
+- #dmvnspecial_report : Báo cáo, bóc phốt...v.v...
+- #dmvnspecial_offline : Các buổi chia sẻ ngoại tuyến
+- #dmvnspecial_relax : Tụ tập, nhậu nhẹp , giao lưu
+- #dmvnspecial_customer : Chia sẻ kèo, khách hàng...
+- #dmvnspecial_data : Chia sẻ data, dữ liệu ..v.v..
+- #dmvnspecial_project : Chia sẻ dự án DM
+- #dmvnspecial_software : Chia sẻ phần mềm
 
 (Danh sách hashtag sẽ được cập nhật thêm cho phù hợp với nhóm…)
 
